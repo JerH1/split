@@ -245,7 +245,7 @@ export const parseReceipt = action({
 
     // Call Claude Vision API with structured outputs beta
     const response = await anthropic.beta.messages.create({
-      model: "claude-sonnet-4-5-20250929",
+      model: "claude-sonnet-5-6",
       max_tokens: 2048,
       betas: ["structured-outputs-2025-11-13"],
       messages: [
